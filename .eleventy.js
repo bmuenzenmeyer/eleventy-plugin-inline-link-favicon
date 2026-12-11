@@ -1,7 +1,7 @@
 const SERVICE_BASE = `https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=%%URL%%&size=%%SIZE%%`
 
 const applyTemplate = (text, href, size) => {
-	return `<a href="${href}"><img alt="favicon for ${href}" loading="lazy" style="max-height: 1em; position: relative; top: .2em; margin-right: .2em" src="${SERVICE_BASE.replace(
+	return `<a href="${href}"><img alt="" aria-hidden="true" loading="lazy" style="max-height: 1em; position: relative; top: .2em; margin-right: .2em; user-select: none" src="${SERVICE_BASE.replace(
 		"%%URL%%",
 		href
 	).replace("%%SIZE%%", size)}"/>${text}</a>`

@@ -45,9 +45,16 @@ returns
 ~~~~~~~~~~html
 <a href="https://front-end.social/@brian"
 	><img
-		alt="favicon for https://front-end.social/@brian"
+		alt=""
+		aria-hidden="true"
 		loading="lazy"
-		style="max-height: 1em; position: relative; top: 0.2em; margin-right: 0.2em"
+		style="
+			max-height: 1em;
+			position: relative;
+			top: 0.2em;
+			margin-right: 0.2em;
+			user-select: none;
+		"
 		src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://front-end.social/@brian&size=128"
 	/>@brian</a
 >

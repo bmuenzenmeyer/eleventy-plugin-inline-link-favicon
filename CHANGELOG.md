@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.1.1](https://github.com/bmuenzenmeyer/eleventy-plugin-inline-link-favicon/compare/v1.1.0...v1.1.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **plugin:** mark favicon as decorative so it is omitted from copied text ([ae686d3](https://github.com/bmuenzenmeyer/eleventy-plugin-inline-link-favicon/commit/ae686d320aa5d765aa1dd1448ce6f1664c706659))
+
 ## [1.1.0](https://github.com/bmuenzenmeyer/eleventy-plugin-inline-link-favicon/compare/v1.0.5...v1.1.0) (2023-02-25)
 
 
